@@ -16,7 +16,13 @@ I’m Meet Bhatt. I write firmware for DC fast chargers and build tools for hard
 
 **Have a project in mind?** [Message me on LinkedIn](https://www.linkedin.com/in/meetbhatt2113) with your board or MCU, the interface you’re using, what needs to work and your target date.
 
-### Open source · [Embedded HW Design Agent](https://github.com/meetbhatt2113/embedded-hw-design-agent)
+### Open-source contribution · [salitronic/eda-agent](https://github.com/salitronic/eda-agent)
+
+While testing the bridge in EasyEDA Pro, I found that an outdated editor tab could overwrite newer PCB edits. I [added a guard against conflicting saves](https://github.com/salitronic/eda-agent/pull/547), [fixed PCB layer lookup in Edge](https://github.com/salitronic/eda-agent/pull/546) and [corrected tool failures found during live testing](https://github.com/salitronic/eda-agent/pull/548).
+
+The maintainer cherry-picked these fixes into `main` with me credited as author. [View my commits →](https://github.com/salitronic/eda-agent/commits/main/?author=meetbhatt2113)
+
+### My project · [Embedded HW Design Agent](https://github.com/meetbhatt2113/embedded-hw-design-agent)
 
 I built this tool to catch schematic and PCB problems before fabrication. Its [62 review rules](https://github.com/meetbhatt2113/embedded-hw-design-agent/blob/main/docs/RULES.md) check for issues such as floating enable pins, missing pull-ups and overloaded regulators.
 
